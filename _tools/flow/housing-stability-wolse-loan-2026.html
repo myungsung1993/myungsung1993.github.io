@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~6 (주택도시기금 이용절차 6단계, 위→아래 순서)
+window.FLOW = { height: 1330, label: "2026 주거안정 월세대출",
+  note: { steps: [[1, "대출 조건 확인"]], sub: "임대차계약 · 보증금 5% 이상 지불" },
+  applicant: { y0: 340, y1: 1130, lines: [] },
+  boxes: [
+    { y: 340, h: 210, main: 1, lines: [["head", "대출 신청 (중 1곳)"], ["title", "기금e든든 온라인"], ["text", "은행 지점 방문"]] },
+    { y: 640, h: 170, lines: [["title", "주택도시보증공사"], ["text", "(HUG)"], ["em", "자산 심사"]] },
+    { y: 900, h: 230, lines: [["title", "은행 지점"], ["text", "소득·담보물 심사"], ["em", "대출 승인·실행"]] } ],
+  arrows: [
+    { type: "in", y: 445, n: 2, label: "대출 신청" },
+    { type: "v", y0: 550, y1: 640, n: 3, label: "자산 심사" },
+    { type: "out", y: 725, dash: 1, n: 4, label: "결과 문자" },
+    { type: "in", y: 970, n: 5, label: "서류 제출" },
+    { type: "out", y: 1075, n: 6, label: "대출 실행", sub: ["매달 집주인 통장"] } ],
+  notesY: 1190, notes: ["HF 월세자금보증도 따로 신청", "상담 1566-9009 · 자산 심사 1551-3119"],
+  foot: "2026.11.29 기준 · 출처: 주택도시기금" };
+</script><script src="flow.js"></script></body></html>
