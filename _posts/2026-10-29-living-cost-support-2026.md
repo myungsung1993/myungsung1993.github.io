@@ -35,6 +35,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 |---|---|
 | 소득이 거의 없어 생활비가 부족하다 | [생계급여 총정리]({% post_url 2026-10-24-livelihood-benefit-2026 %}) |
 | 월세·전세 부담이 크거나 집이 낡았다 | [주거급여 총정리]({% post_url 2026-10-23-housing-benefit-2026 %}) |
+| 월세를 낮은 금리로 빌리고 싶다 (무주택 세대주, 월 최대 60만 원) | [주거안정 월세대출]({% post_url 2026-11-30-housing-stability-wolse-loan-2026 %}) |
 | 병원비가 부담된다 (소득인정액 중위소득 40% 이하) | [의료급여 총정리]({% post_url 2026-11-07-medical-aid-2026 %}) |
 | 만 65세 이상이다 | [기초연금 총정리]({% post_url 2026-10-24-basic-pension-2026 %}) |
 | 18세 이상 중증장애인이다 | [장애인연금 총정리]({% post_url 2026-10-25-disability-pension-2026 %}) |
