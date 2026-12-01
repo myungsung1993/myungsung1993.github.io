@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~6 (위→아래 순서)
+window.FLOW = { height: 1200, label: "2026 국가건강검진",
+  applicant: { y0: 200, y1: 1030, lines: [] },
+  boxes: [
+    { y: 200, h: 300, lines: [["title", "국민건강보험공단"], ["text", "연초 안내문 · 검진표 발송"], ["text", "누리집 건강모아"]] },
+    { y: 580, h: 450, main: 1, lines: [["title", "지정 검진기관"], ["text", "검진표 · 신분증 확인"], ["em", "올해 안에 검진"], ["text", "15일 안 결과 통보"]] } ],
+  arrows: [
+    { type: "out", y: 270, n: 1, label: "검진표\n받기", sub: ["직장가입자는", "회사로 명단"] },
+    { type: "in", y: 480, n: 2, label: "대상 조회·\n기관 찾기" },
+    { type: "in", y: 720, n: 3, label: "검진받기", sub: ["검진표·신분증"] },
+    { type: "out", y: 920, n: 4, label: "결과 받기", sub: ["15일 안"] } ],
+  notesY: 1070, notes: ["따로 신청하지 않아요", "검진표 잃어버리면 공단 지사 검진확인서"],
+  foot: "2026.12.1 기준 · 출처: 보건복지부·국민건강보험공단" };
+</script><script src="flow.js"></script></body></html>

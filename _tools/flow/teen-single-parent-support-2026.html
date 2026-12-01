@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~6 (위→아래 순서)
+window.FLOW = { height: 1240, label: "2026 청소년 한부모 지원",
+  applicant: { y0: 200, y1: 1090, lines: [] },
+  boxes: [
+    { y: 200, h: 340, lines: [["title", "주민센터 · 복지로"], ["text", "연중 신청"], ["text", "자립지원 제공신청서 함께"]] },
+    { y: 620, h: 470, main: 1, lines: [["title", "시 · 군 · 구"], ["text", "청소년 한부모 여부 확인"], ["text", "소득 · 재산 · 직접 양육 확인"], ["em", "결정 · 매월 지급"]] } ],
+  arrows: [
+    { type: "in", y: 300, n: 1, label: "신청" },
+    { type: "in", y: 450, n: 2, label: "서류 제출", sub: ["자립활동 증빙"] },
+    { type: "out", y: 900, n: 4, label: "매월 받기", sub: ["정기지급일 · 계좌"] } ],
+  notesY: 1150, notes: ["자립촉진수당은 1·4·7·10월에 자립활동 다시 확인", [3, "시·군·구가 조사해 결정", 590]],
+  foot: "2026.12.1 기준 · 출처: 성평등가족부" };
+</script><script src="flow.js"></script></body></html>
