@@ -132,6 +132,7 @@ image: /assets/images/cards/childbirth-pension-credit-2026.png
 
 - [2026 출산지원금 총정리]({% post_url 2026-10-14-birth-support-2026 %}): 첫만남이용권·부모급여·아동수당 등 아이 낳은 뒤 바로 받는 지원
 - [육아휴직 급여·출산휴가 급여]({% post_url 2026-10-14-leave-pay-2026 %}): 출산 전후 일을 쉬는 동안 받는 급여와 신청 방법
+- [국민연금 실업크레딧]({% post_url 2026-12-04-unemployment-pension-credit-2026 %}): 실업급여를 받는 동안 보험료 75%를 지원받고 가입기간을 인정받는 또 다른 크레딧
 - [기초연금]({% post_url 2026-10-24-basic-pension-2026 %}): 만 65세 이후 소득 기준으로 받는 또 다른 노후 연금
 
 ---
