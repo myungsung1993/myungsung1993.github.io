@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (시행령 제25조의3: 신청 기한·30일마다 고지, 보조금24: 고용센터·공단 지사)
+window.FLOW = { height: 1180, label: "국민연금 실업크레딧",
+  note: { main: "실업급여 끝난 달의 다음 달 15일까지 신청", sub: "실업급여 신청 때 고용센터에서 같이 하면 편해요" },
+  applicant: { y0: 340, y1: 1010, lines: ["실업급여 수급자"] },
+  boxes: [
+    { y: 340, h: 220, lines: [["title", "고용센터 · 공단 지사"], ["text", "(중 1곳)"], ["em", "실업크레딧 신청"]] },
+    { y: 640, h: 370, main: 1, lines: [["title", "국민연금공단"], ["em", "본인 보험료 고지"], ["text", "30일마다"], ["em", "가입기간 인정"]] } ],
+  arrows: [
+    { type: "in", y: 450, n: 1, label: "신청", sub: ["전자민원도 가능"] },
+    { type: "out", y: 740, n: 2, label: "고지서\n받기", sub: ["실업급여 받은 날", "30일 쌓일 때마다"] },
+    { type: "in", y: 910, n: 3, label: "25% 내기", sub: ["안 내면 철회 간주", "종료일부터 3개월"] } ],
+  notesY: 1080, notes: ["낸 기간은 가입기간으로 인정(평생 최대 12개월)"],
+  foot: "2026.12.3 기준 · 출처: 국민연금법 시행령·보조금24" };
+</script><script src="flow.js"></script></body></html>
