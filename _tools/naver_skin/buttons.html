@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>buttons</title>
+<!-- 네이버 사이드바 "카테고리 바로가기" 위젯 버튼(170×76, 2026-12-04). 위젯은 폭 170 iframe 안에 보여서 타이틀 위에 겹칠 수 없음 → 사이드바 버튼으로. #0~#6 -->
+<style>body{margin:0}.b{width:170px;height:76px;border-radius:14px;background:#1a6fd1;display:flex;align-items:center;gap:10px;padding-left:10px;box-sizing:border-box;font:800 17px Pretendard,"Malgun Gothic",sans-serif;color:#fff;letter-spacing:-.5px}
+.b img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;box-sizing:border-box}</style></head><body><div class="b" id="b"></div>
+<script>const T=[["출산·육아","birth","../../assets/images/topics/birth.png"],["신혼부부","newlywed","../../assets/images/topics/newlywed.png"],["청년","youth","../../assets/images/topics/youth.png"],["생활비 지원","living","../../assets/images/topics/living-cost.png"],["일자리·창업","jobs","../../assets/images/topics/jobs.png"],["상황별 모음","situation","../../assets/brand/char/welcome.png"],["정책뉴스","news","../../assets/brand/char/talk.png"]];
+const t=T[+location.hash.slice(1)||0];document.getElementById("b").innerHTML=`<img src="${t[2]}">${t[0]}`;</script></body></html>

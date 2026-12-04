@@ -3,7 +3,7 @@
      네이버 제한(사용자 캡처): 타이틀 가로 966, 세로 50~600 / 스킨배경 상단 가로 최대 3000. 바탕색 #e8f2fe를 두 그림이 같이 써서 이음새가 안 보이게 한다. -->
 <style>
 body{margin:0;font-family:Pretendard,"Malgun Gothic",sans-serif}
-#title{display:none;position:relative;width:966px;height:600px;background:#e8f2fe;overflow:hidden}
+#title{display:none;position:relative;width:966px;height:var(--h,600px);background:#e8f2fe;overflow:hidden}
 #bg{display:none;width:3000px;height:700px;background:linear-gradient(180deg,#e8f2fe 0,#e8f2fe 600px,#f4f8fd 700px)}
 .on{display:block!important}
 .tag{position:absolute;left:44px;top:46px;background:#1a6fd1;color:#fff;font-size:22px;font-weight:800;padding:7px 18px;border-radius:10px}
@@ -31,5 +31,5 @@ h1 span{color:#1a6fd1}
 <script>
 const T=[["출산·육아","../../assets/images/topics/birth.png"],["신혼부부","../../assets/images/topics/newlywed.png"],["청년","../../assets/images/topics/youth.png"],["생활비 지원","../../assets/images/topics/living-cost.png"],["일자리·창업","../../assets/images/topics/jobs.png"],["상황별 모음","../../assets/brand/char/welcome.png"],["정책뉴스","../../assets/brand/char/talk.png"]];
 document.getElementById("tiles").innerHTML=T.map(([n,s])=>`<div class="t"><img src="${s}">${n}</div>`).join("");
-document.getElementById((location.hash||"#title").slice(1)).classList.add("on");
+const h=(location.hash||"#title").slice(1);if(h==="short"){document.getElementById("title").style.setProperty("--h","390px");document.getElementById("tiles").remove();document.getElementById("title").classList.add("on")}else document.getElementById(h).classList.add("on");
 </script></body></html>
