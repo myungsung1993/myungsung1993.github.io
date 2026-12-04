@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~5 (서민금융진흥원 햇살론유스 이용절차). 2는 주체가 본문에 없어 메모로
+window.FLOW = { height: 1260, label: "햇살론유스",
+  applicant: { y0: 220, y1: 1120, lines: ["만 19~34세 청년"] },
+  boxes: [
+    { y: 220, h: 200, main: 1, lines: [["title", "서민금융진흥원 앱"], ["text", "자격 확인"], ["em", "보증 신청 접수"]] },
+    { y: 560, h: 240, main: 1, lines: [["title", "서민금융진흥원"], ["text", "비대면 심사"], ["em", "보증 승인 · 약정"]] },
+    { y: 900, h: 220, lines: [["title", "협약은행 (중 1곳)"], ["text", "은행 대출 심사"], ["em", "대출 실행"]] } ],
+  arrows: [
+    { type: "in", y: 330, n: 1, label: "보증 신청", sub: ["서금원 앱으로만"] },
+    { type: "in", y: 630, n: 3, label: "서류 제출", sub: ["1개월 안 발급 원본"] },
+    { type: "out", y: 770, n: 4, label: "약정" },
+    { type: "in", y: 1010, n: 5, label: "대출 신청", sub: ["은행 앱으로"] } ],
+  notes: [[2, "금융교육 이수", 480], "+보증 신청일 기준 6개월 안 기록"],
+  foot: "2026.12.4 기준 · 출처: 서민금융진흥원" };
+</script><script src="flow.js"></script></body></html>
