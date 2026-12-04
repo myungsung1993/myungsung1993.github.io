@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><title>naver skin draft</title>
+<!-- 네이버 블로그 홈페이지형 대문 시안 (2026-12-04). 사용자 확정: #d (위 C 하늘색 대문 + 아래 B 파란 칸 7개). a·b·c는 고르기 전 시안. 크기는 리모콘 직접등록 제한을 받은 뒤 맞춘다. -->
+<style>
+@font-face{font-family:P;src:local("Pretendard"),local("Malgun Gothic")}
+body{margin:0;width:1920px;font-family:Pretendard,"Malgun Gothic",sans-serif;background:#eef3f9}
+.v{display:none}.v.on{display:block}
+.hero{position:relative;height:480px;overflow:hidden}
+.tiles{display:flex;gap:18px;justify-content:center;padding:28px 0 34px;background:#fff}
+.t{width:168px;height:168px;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:21px;color:#1b2430}
+.t img{width:96px;height:96px;object-fit:contain}
+.note{font:600 18px "Malgun Gothic";color:#6b7684;text-align:center;padding:10px;background:#fff}
+/* A: 지금 대문을 넓힌 파란 띠 */
+#a .hero{background:linear-gradient(90deg,#1a6fd1 0%,#2f86e6 55%,#cfe4fb 100%)}
+#a .logo{position:absolute;left:330px;top:90px;width:300px;height:300px;border-radius:50%;background:#fff;box-shadow:0 0 0 10px rgba(255,255,255,.35)}
+#a .logo img{width:100%;height:100%;border-radius:50%}
+#a h1{position:absolute;left:690px;top:95px;margin:0;font-size:120px;color:#fff;letter-spacing:-4px}
+#a .sub{position:absolute;left:695px;top:255px;font-size:44px;font-weight:800;color:#fff}
+#a .sub2{position:absolute;left:697px;top:325px;font-size:28px;font-weight:600;color:#e3efff}
+#a .perch{position:absolute;right:240px;bottom:4px;width:420px}
+#a .t{background:#f1f6fd}
+/* B: 가운데 큰 글씨 + 지도 든 새 (참고 블로그 구성) */
+#b .top{height:110px;background:#fff;display:flex;align-items:center;padding:0 330px;gap:26px;border-bottom:1px solid #e3e8ef}
+#b .top img{width:76px;height:76px;border-radius:50%}
+#b .top b{font-size:44px;color:#1a6fd1;letter-spacing:-1px}
+#b .top span{font-size:20px;color:#4a5565;border-left:2px solid #d5dbe3;padding-left:22px;line-height:1.5}
+#b .top em{margin-left:auto;font-style:normal;font-size:24px;font-weight:800;color:#1b2430}
+#b .hero{height:440px;background:radial-gradient(circle at 70% 40%,#3b93ee,#1a6fd1 60%,#145bb0)}
+#b .hero .k{position:absolute;left:0;right:0;top:70px;text-align:center;color:#fff}
+#b .hero .k p{margin:0;font-size:40px;font-weight:700;letter-spacing:8px;opacity:.9}
+#b .hero .k h1{margin:6px 0 0;font-size:130px;letter-spacing:-4px}
+#b .pill{display:inline-block;margin-top:14px;background:#ffd84d;color:#1b2430;font-size:32px;font-weight:800;padding:12px 40px;border-radius:40px}
+#b .hero .map{position:absolute;left:250px;bottom:-10px;width:330px}
+#b .hero .hap{position:absolute;right:270px;bottom:10px;width:280px}
+#b .t{background:#1a6fd1;color:#fff}#b .t img{background:#fff;border-radius:50%;padding:6px}
+/* C: 밝은 하늘색 + 왼쪽 글, 오른쪽 그림 */
+#c .hero{background:linear-gradient(180deg,#e8f2fe,#f7fbff)}
+#c .txt{position:absolute;left:330px;top:90px}
+#c .txt .tag{display:inline-block;background:#1a6fd1;color:#fff;font-size:26px;font-weight:800;padding:8px 22px;border-radius:12px}
+#c .txt h1{margin:22px 0 0;font-size:84px;line-height:1.15;color:#1b2430;letter-spacing:-3px}
+#c .txt h1 span{color:#1a6fd1}
+#c .txt p{margin:22px 0 0;font-size:28px;color:#4a5565;font-weight:600}
+#c .circle{position:absolute;right:420px;top:40px;width:400px;height:400px;border-radius:50%;background:#fff;box-shadow:0 10px 40px rgba(26,111,209,.15)}
+#c .circle img{position:absolute;left:40px;top:30px;width:320px}
+#c .perch{position:absolute;right:250px;bottom:0;width:300px}
+#c .t{background:#fff;border:3px solid #cfe1fa}
+/* D: 위 C + 아래 B (2026-12-04 사용자 선택) */
+#d .hero{background:linear-gradient(180deg,#e8f2fe,#f7fbff)}
+#d .txt{position:absolute;left:330px;top:90px}
+#d .txt .tag{display:inline-block;background:#1a6fd1;color:#fff;font-size:26px;font-weight:800;padding:8px 22px;border-radius:12px}
+#d .txt h1{margin:22px 0 0;font-size:84px;line-height:1.15;color:#1b2430;letter-spacing:-3px}
+#d .txt h1 span{color:#1a6fd1}
+#d .txt p{margin:22px 0 0;font-size:28px;color:#4a5565;font-weight:600}
+#d .circle{position:absolute;right:420px;top:40px;width:400px;height:400px;border-radius:50%;background:#fff;box-shadow:0 10px 40px rgba(26,111,209,.15)}
+#d .circle img{position:absolute;left:40px;top:30px;width:320px}
+#d .perch{position:absolute;right:250px;bottom:0;width:300px}
+#d .t{background:#1a6fd1;color:#fff}#d .t img{background:#fff;border-radius:50%;padding:6px}
+</style></head><body>
+<div class="v" id="a">
+  <div class="hero"><div class="logo"><img src="../../assets/images/logo-circle.png"></div>
+    <h1>지원길</h1><div class="sub">정부 지원금, 공식 자료로 쉽게 정리해요</div><div class="sub2">개인이 공식 자료를 정리한 블로그 · jiwongil.kr</div>
+    <img class="perch" src="../../assets/brand/char/perch.png"></div>
+  <div class="tiles" id="ta"></div>
+</div>
+<div class="v" id="b">
+  <div class="top"><img src="../../assets/images/logo-circle.png"><b>지원길</b><span>출산·육아 · 신혼부부 · 청년<br>생활비 · 일자리 정부 지원금 정리</span><em>jiwongil.kr</em></div>
+  <div class="hero"><div class="k"><p>정부 지원금 길잡이</p><h1>지원길</h1><div class="pill">공식 자료로 확인한 금액·조건·신청 방법</div></div>
+    <img class="map" src="../../assets/brand/char/map.png"><img class="hap" src="../../assets/brand/char/happy.png"></div>
+  <div class="tiles" id="tb"></div>
+</div>
+<div class="v" id="c">
+  <div class="hero"><div class="txt"><div class="tag">지원길</div><h1>받을 수 있는 지원금,<br><span>공식 자료</span>로 쉽게</h1><p>금액·조건·신청 방법을 원문과 대조해 정리해요 · 개인 운영</p></div>
+    <div class="circle"><img src="../../assets/brand/char/guide.png"></div><img class="perch" src="../../assets/brand/char/perch.png"></div>
+  <div class="tiles" id="tc"></div>
+</div>
+<div class="v" id="d">
+  <div class="hero"><div class="txt"><div class="tag">지원길</div><h1>받을 수 있는 지원금,<br><span>공식 자료</span>로 쉽게</h1><p>금액·조건·신청 방법을 원문과 대조해 정리해요 · 개인 운영</p></div>
+    <div class="circle"><img src="../../assets/brand/char/guide.png"></div><img class="perch" src="../../assets/brand/char/perch.png"></div>
+  <div class="tiles" id="td"></div>
+</div>
+<div class="note">시안 · 크기는 네이버 리모콘 제한에 맞춰 조정 예정 · 칸을 누르면 그 카테고리로 이동</div>
+<script>
+const T=[["출산·육아","../../assets/images/topics/birth.png"],["신혼부부","../../assets/images/topics/newlywed.png"],["청년","../../assets/images/topics/youth.png"],["생활비 지원","../../assets/images/topics/living-cost.png"],["일자리·창업","../../assets/images/topics/jobs.png"],["상황별 모음","../../assets/brand/char/welcome.png"],["정책뉴스","../../assets/brand/char/talk.png"]];
+for(const id of ["ta","tb","tc","td"])document.getElementById(id).innerHTML=T.map(([n,s])=>`<div class="t"><img src="${s}">${n}</div>`).join("");
+const k=(location.hash||"#a").slice(1);document.getElementById(k).classList.add("on");
+</script></body></html>
