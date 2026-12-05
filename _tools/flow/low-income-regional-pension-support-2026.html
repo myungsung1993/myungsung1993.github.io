@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (공단 전자민원 처리절차, 시행령 제73조의5: 공단 신청 → 지원금 뺀 보험료 고지 → 납부 확인 후 해당 월 지원)
+window.FLOW = { height: 900, label: "저소득 지역가입자 보험료 지원",
+  note: { main: "신고소득 월 80만 원 미만 지역가입자", sub: "재산 과세표준 6억 원 · 종합소득(사업·근로 제외) 1,680만 원 미만" },
+  applicant: { y0: 300, y1: 640, lines: ["지역가입자"] },
+  boxes: [
+    { y: 300, h: 340, main: 1, lines: [["head", "신청 (중 1곳)"], ["title", "국민연금공단"], ["text", "누리집 · 모바일 앱"], ["text", "전화 · 우편 · 팩스 · 지사"], ["em", "조건 확인 · 결과 통보"]] } ],
+  arrows: [
+    { type: "in", y: 420, n: 1, label: "지원 신청" },
+    { type: "out", y: 560, n: 2, label: "결과 통보" } ],
+  notesY: 760, notes: [[3, "지원금을 뺀 보험료 고지 → 내면 그달 지원"], "+생애 최대 12개월"],
+  foot: "2026.12.5 기준 · 출처: 국민연금공단·시행령" };
+</script><script src="flow.js"></script></body></html>
