@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (국민건강보험법 제110조, 공단 임의계속가입자 가입 안내)
+window.FLOW = { height: 1180, label: "건강보험 임의계속가입",
+  note: { main: "첫 지역보험료 납부기한에서 2개월 안에 신청", sub: "고지서 받으면 임의계속보험료와 비교해 보세요" },
+  applicant: { y0: 340, y1: 1010, lines: ["퇴직자"] },
+  boxes: [
+    { y: 340, h: 670, main: 1, lines: [["title", "국민건강보험공단"], ["em", "지역보험료 고지"], ["em", "임의계속가입 접수"], ["text", "홈페이지·앱·1577-1000"], ["text", "지사 방문·팩스 (중 1곳)"]] } ],
+  arrows: [
+    { type: "out", y: 450, n: 1, label: "고지서\n받기", sub: ["퇴직 후 첫", "지역보험료"] },
+    { type: "in", y: 680, n: 2, label: "신청", sub: ["납부기한에서", "2개월 안"] },
+    { type: "in", y: 910, n: 3, label: "첫 보험료\n내기", sub: ["납부기한에서 2개월", "넘게 안 내면", "자격 취소"] } ],
+  notesY: 1080, notes: ["퇴직 다음 날부터 최대 36개월 직장 기준 보험료"],
+  foot: "2026.12.8 기준 · 출처: 국민건강보험법·국민건강보험공단" };
+</script><script src="flow.js"></script></body></html>
