@@ -189,6 +189,7 @@ image: /assets/images/cards/unemployment-benefit-2026.png
 - [2026 국민취업지원제도 총정리]({% post_url 2026-10-18-national-employment-support-2026 %}): 실업급여를 못 받거나 다 받은 뒤 6개월이 지나면 참여할 수 있는 구직촉진수당(월 60만 원)
 - [2026 국민내일배움카드 총정리]({% post_url 2026-10-18-tomorrow-learning-card-2026 %}): 실업급여를 받으면서도 쓸 수 있는 직업훈련비 카드
 - [국민연금 실업크레딧]({% post_url 2026-12-04-unemployment-pension-credit-2026 %}): 실업급여를 받는 동안 국민연금 보험료의 75%를 나라가 내 주는 제도(본인 25%, 평생 최대 12개월)
+- [건강보험 임의계속가입]({% post_url 2026-12-09-health-insurance-continued-coverage-2026 %}): 퇴직 뒤 지역 건강보험료가 오르면 직장 기준 보험료를 최대 36개월 낼 수 있는 제도
 - [2026 긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %}): 실직 직후 실업급여가 나오기 전 생계가 막막할 때 알아보는 지원
 
 ---
