@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (노동포털 체불임금 해결방법, 근로복지공단 간이대지급금 사업소개, 시행령 제9조)
+window.FLOW = { height: 1180, label: "체불임금 간이대지급금",
+  note: { main: "체불 확인서 첫 발급일부터 6개월 안에 청구", sub: "법원 판결로 받는 경우 확정일부터 1년 안" },
+  applicant: { y0: 340, y1: 1010, lines: ["체불 근로자"] },
+  boxes: [
+    { y: 340, h: 360, lines: [["title", "지방고용노동관서"], ["text", "(노동포털 온라인 가능)"], ["em", "진정 접수"], ["em", "체불 확인서 발급"]] },
+    { y: 770, h: 240, main: 1, lines: [["title", "근로복지공단"], ["text", "토탈서비스·지사 (중 1곳)"], ["em", "간이대지급금 지급"]] } ],
+  arrows: [
+    { type: "in", y: 420, n: 1, label: "진정\n내기", sub: ["퇴직(재직자는", "마지막 체불)", "다음 날부터 1년"] },
+    { type: "out", y: 650, n: 2, label: "확인서\n받기", sub: ["체불 임금등·", "사업주 확인서"] },
+    { type: "in", y: 825, n: 3, label: "청구", sub: ["첫 발급일부터", "6개월 안"] },
+    { type: "out", y: 975, n: 4, label: "지급 결정", sub: ["14일 안", "(토·공휴일 제외)"] } ],
+  notesY: 1080, notes: ["최대 1,000만 원(항목별 700만 원 한도)"],
+  foot: "2026.12.9 기준 · 출처: 임금채권보장법·근로복지공단·고용노동부" };
+</script><script src="flow.js"></script></body></html>
