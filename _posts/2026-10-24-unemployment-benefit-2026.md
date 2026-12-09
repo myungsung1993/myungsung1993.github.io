@@ -193,6 +193,7 @@ image: /assets/images/cards/unemployment-benefit-2026.png
 - [2026 긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %}): 실직 직후 실업급여가 나오기 전 생계가 막막할 때 알아보는 지원
 
 ---
+- [체불임금 간이대지급금]({% post_url 2026-12-10-unpaid-wage-guarantee-2026 %}): 회사가 월급·퇴직금을 주지 않을 때 나라가 먼저 최대 1,000만 원까지 주는 제도
 
 ## 출처
 
