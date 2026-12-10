@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~5 (공단 치과임플란트·노인틀니 급여안내, Q&A)
+window.FLOW = { height: 1440, label: "65세 이상 임플란트·틀니",
+  note: { main: "시술 전에 대상자로 등록해야 건강보험 적용", sub: "등록 전에 시작한 시술은 건강보험이 안 돼요" },
+  applicant: { y0: 350, y1: 1270, lines: ["만 65세 이상"] },
+  boxes: [
+    { y: 350, h: 300, lines: [["title", "시술받을 치과 병·의원"], ["text", "진료 · 대상 판정"], ["em", "공단에 대신 등록"]] },
+    { y: 730, h: 180, lines: [["title", "국민건강보험공단"], ["text", "(의료급여는 시·군·구청)"], ["em", "등록 결과 통보"]] },
+    { y: 990, h: 280, main: 1, lines: [["title", "같은 치과 병·의원"], ["em", "단계별 시술"], ["text", "진단 → 본체 → 보철"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "진료받기" },
+    { type: "in", y: 600, n: 2, label: "등록 신청" },
+    { type: "v", y0: 650, y1: 730, label: "전산 등록" },
+    { type: "in", y: 1050, n: 4, label: "단계별 시술", sub: ["단계마다 진료비"] },
+    { type: "out", y: 1195, n: 5, label: "사후점검", sub: ["보철 뒤 3개월", "진찰료만"] } ],
+  notesY: 960, notes: [[3, "공단 등록 결과를 치과가 확인한 뒤 시술 시작", 960]],
+  foot: "2026.12.10 기준 · 출처: 국민건강보험공단" };
+</script><script src="flow.js"></script></body></html>
