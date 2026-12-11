@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~6 (노인장기요양보험법 제13·16·27조, 시행규칙 제2조, 공단 신청절차)
+window.FLOW = { height: 1660, label: "노인장기요양보험",
+  note: { main: "등급을 받아야 장기요양 서비스 이용", sub: "65세 미만은 치매·뇌혈관 질환 등이 있을 때만" },
+  applicant: { y0: 350, y1: 1520, lines: ["65세 이상 등"] },
+  boxes: [
+    { y: 350, h: 300, lines: [["title", "국민건강보험공단"], ["text", "지사(운영센터)"], ["em", "신청 접수 · 방문조사"]] },
+    { y: 730, h: 190, lines: [["title", "병·의원 · 보건소"], ["em", "의사소견서 발급"]] },
+    { y: 1040, h: 180, lines: [["title", "국민건강보험공단"], ["em", "장기요양인정서 보냄"]] },
+    { y: 1300, h: 220, main: 1, lines: [["title", "장기요양기관"], ["em", "계약 · 서비스 이용"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "신청", sub: ["방문·우편", "팩스·인터넷"] },
+    { type: "out", y: 590, n: 2, label: "방문조사", sub: ["집으로 찾아와요"] },
+    { type: "in", y: 815, n: 3, label: "소견서 내기", sub: ["의뢰서 가져가서", "받아 공단에 제출"] },
+    { type: "out", y: 1130, n: 5, label: "결과 받기", sub: ["인정서·이용계획서"] },
+    { type: "in", y: 1400, n: 6, label: "계약·이용", sub: ["본인부담", "재가급여 15%"] } ],
+  notesY: 990, notes: [[4, "등급판정위원회가 신청일부터 30일 안에 판정", 990]],
+  foot: "2026.12.12 기준 · 출처: 노인장기요양보험법·국민건강보험공단" };
+</script><script src="flow.js"></script></body></html>
