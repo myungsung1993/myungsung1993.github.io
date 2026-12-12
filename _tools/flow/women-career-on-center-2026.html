@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~5 (여성경력온센터 누리집 FAQ·직업교육훈련·여성인턴, 2026 사업지침)
+window.FLOW = { height: 1300, label: "여성경력온센터 이용",
+  note: { main: "직업훈련·집단상담은 과정별 모집 때 신청", sub: "대표전화 1544-1199" },
+  applicant: { y0: 340, y1: 1140, lines: ["취업을", "원하는 여성"] },
+  boxes: [
+    { y: 340, h: 660, main: 1, lines: [["title", "여성경력온센터"], ["text", "(옛 새일센터, 전국 159곳)"], ["em", "상담·구직 등록"], ["em", "집단상담·직업훈련·인턴"], ["em", "일자리 알선"]] } ],
+  arrows: [
+    { type: "in", y: 400, n: 1, label: "센터\n찾기", sub: ["1544-1199·", "누리집"] },
+    { type: "in", y: 580, n: 2, label: "상담·\n구직 등록", sub: ["센터 상담사와"] },
+    { type: "in", y: 760, n: 3, label: "프로그램\n신청", sub: ["직업훈련은", "서류·면접 선발"] },
+    { type: "out", y: 940, n: 4, label: "취업 연계", sub: ["일자리 알선·", "인턴 회사 연결"] } ],
+  notesY: 1080, notes: [[5, "취업 뒤 사후관리"], "+인턴 뒤 정규직 6개월 근속 시 60만 원"],
+  foot: "2026.12.12 기준 · 출처: 성평등가족부 사업지침·여성경력온센터" };
+</script><script src="flow.js"></script></body></html>
