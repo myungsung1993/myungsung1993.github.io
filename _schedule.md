@@ -15,13 +15,8 @@
 - [ ] 새 글·고친 글 주소는 아래 "수집 요청 대기"에 모아 두고, **5개 모이면** 사용자에게 한 번에 안내(12/2 사용자: "5개 모이면 할게") → 네이버 서치어드바이저 수집 요청 먼저, 구글 색인 요청은 그다음 (사용자)
 
 ## 수집 요청 대기 (5개 모이면 안내, 요청 끝나면 비움)
-- [ ] **12/12(토) 중 사용자가 요청**(12/12 사용자: "서치콘솔 등록은 오늘 12/12 중에"): 아래 6개 + 오늘 08:00 장기요양 글 주소 https://jiwongil.kr/2026/12/12/long-term-care-insurance-2026/ → 네이버 먼저, 구글 다음
-- https://jiwongil.kr/2026/12/06/low-income-regional-pension-support-2026/ (12/6 새 글)
-- https://jiwongil.kr/2026/12/07/national-work-scholarship-2027/ (12/7 새 글)
-- https://jiwongil.kr/2026/12/08/nutrition-plus-2026/ (12/8 새 글)
-- https://jiwongil.kr/2026/12/09/health-insurance-continued-coverage-2026/ (12/9 새 글)
-- https://jiwongil.kr/2026/12/10/unpaid-wage-guarantee-2026/ (12/10 새 글)
-- https://jiwongil.kr/2026/12/11/senior-implant-denture-2026/ (12/11 새 글)
+- https://jiwongil.kr/2026/12/12/long-term-care-insurance-2026/ (12/12 새 글, 네이버 끝 · 구글은 12/12 하루 할당량 초과로 못 함 → 12/13에 Claude가 다시)
+(12/12 6개 요청 끝: 네이버 사용자 7개 모두, 구글 서치 콘솔 Claude 6개 — 저소득 지역가입자·국가근로장학금·영양플러스·임의계속가입·간이대지급금·임플란트)
 (12/5 5개 모두 요청 끝: 네이버 사용자, 구글 서치 콘솔 Claude 5개(실업크레딧·햇살론유스·두루누리는 첫 등록, 매입임대·독감은 갱신 재요청))
 
 
