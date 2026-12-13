@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~7 (2026년 장애아동가족지원 사업안내 제2편 발달재활서비스)
+window.FLOW = { height: 1980, label: "발달재활서비스",
+  note: { main: "선정되면 보통 다음 달 1일부터 이용", sub: "18세 미만 · 중위소득 180% 이하 · 연중 신청" },
+  applicant: { y0: 350, y1: 1840, lines: ["부모 등"] },
+  boxes: [
+    { y: 350, h: 200, lines: [["title", "병원 (장애 유형별 전문의)"], ["em", "의뢰서 · 검사자료"]] },
+    { y: 640, h: 250, lines: [["title", "읍·면·동 주민센터"], ["text", "또는 복지로 (중 1곳)"], ["em", "신청 접수"]] },
+    { y: 1040, h: 190, lines: [["title", "시·군·구"], ["em", "선정 · 등급 통지"]] },
+    { y: 1300, h: 210, lines: [["title", "국민행복카드"], ["text", "14세 미만 우편 발송"], ["em", "14세 이상 카드사 영업점"]] },
+    { y: 1560, h: 280, main: 1, lines: [["title", "발달재활 제공기관"], ["em", "계약 · 서비스 이용"]] } ],
+  arrows: [
+    { type: "out", y: 450, n: 1, label: "서류 받기", sub: ["9세 미만", "미등록 아동만"] },
+    { type: "in", y: 765, n: 2, label: "신청", sub: ["연중 언제든"] },
+    { type: "out", y: 1135, n: 4, label: "결과 받기", sub: ["등급(지원 금액)"] },
+    { type: "out", y: 1395, n: 5, label: "카드 받기", sub: ["있으면 그대로 사용"] },
+    { type: "in", y: 1630, n: 6, label: "계약", sub: ["본인부담금", "먼저 내기"] },
+    { type: "in", y: 1780, n: 7, label: "이용·결제", sub: ["회마다 카드 결제"] } ],
+  notesY: 965, notes: [[3, "읍·면·동이 건강보험료 등으로 소득 조사", 965]],
+  foot: "2026.12.13 기준 · 출처: 보건복지부 장애아동가족지원 사업안내" };
+</script><script src="flow.js"></script></body></html>
