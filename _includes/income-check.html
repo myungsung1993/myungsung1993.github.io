@@ -1,0 +1,31 @@
+{%- comment -%}
+소득 기준 판별 계산기 (2026-12-14). 사용법: 글 본문에 {% include income-check.html keys="생계급여,의료급여" %}
+keys = _data/income.yml programs 의 name (쉼표로 여러 개). 숫자는 모두 income.yml(공식 원문 대조)에서 가져옴.
+계산은 assets/js/income-check.js. 입력값은 브라우저 안에서만 계산하고 저장·전송하지 않음.
+규칙: CLAUDE.md '도구 페이지'의 소득 기준 판별 계산기 줄
+{%- endcomment -%}
+<div class="calc-box" data-keys="{{ include.keys }}">
+  <p class="calc-title">우리 집 소득으로 확인해 보기</p>
+  <div class="calc-ctrl">
+    <label>가구원 수
+      <select class="calc-size">
+        <option value="1">1인</option><option value="2">2인</option><option value="3" selected>3인</option>
+        <option value="4">4인</option><option value="5">5인</option><option value="6">6인</option>
+      </select>
+    </label>
+    <label class="calc-age" hidden>부모 나이
+      <select class="calc-agesel"></select>
+    </label>
+    <label>한 달 소득
+      <span class="calc-won"><input class="calc-income" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 250"> 만 원</span>
+    </label>
+  </div>
+  <div class="inc-seg calc-years" role="group" aria-label="기준 연도"></div>
+  <div class="calc-out" aria-live="polite"></div>
+  <p class="calc-foot">소득은 월급 같은 근로·사업소득만 있고 재산은 없다고 보고 계산한 <b>간단 확인</b>이에요. 실제로는 재산을 소득으로 바꾼 금액이 더해지거나 재산 기준을 따로 보는 등 계산 방식이 제도마다 달라서, 자격은 주민센터나 복지로에서 확인하세요. 입력한 금액은 저장되거나 전송되지 않아요.</p>
+</div>
+{%- unless income_check_loaded %}
+{%- assign income_check_loaded = true %}
+<script type="application/json" id="income-check-data">{"median": {{ site.data.income.median | jsonify }}, "programs": {{ site.data.income.programs | jsonify }}}</script>
+<script src="{{ "/assets/js/income-check.js" | relative_url }}" defer></script>
+{%- endunless %}

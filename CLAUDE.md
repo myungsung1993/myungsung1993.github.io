@@ -284,6 +284,7 @@ date: YYYY-MM-DD HH:MM:SS +0900
 - **아이 나이별 지원** `/age/`(age.html): 단계와 글 slug만 `_data/age_timeline.yml`에 적는다. 제목·링크는 글에서 자동, 없는 slug는 건너뜀. 출산·육아 새 글을 쓰면 알맞은 단계에 slug를 넣는다(단계 배치도 fact-checker 대상).
 - **소득 기준표** `/income/`(income.html): 숫자는 모두 `_data/income.yml`. 공식 금액표가 있으면 그대로 옮기고(계산 금지), 없으면 페이지가 중위소득×비율을 반올림해 "계산값" 표시. 2027 고시·사업안내가 나오면 연도와 금액을 갱신한다. 이 데이터는 Fable 모델로 원문 대조(사용자 지정).
 - **신청 마감 달력** `/deadlines/`(deadlines.html): 글 머리말 `deadline`·`deadline_open`(없으면 `deadline_note`)으로 자동.
+- **소득 기준 판별 계산기** (2026-12-14 사용자: "각 게시글에 해당 계산기를 사용하게끔"): 글 본문 소득 기준 설명 바로 아래에 `{% include income-check.html keys="제도 이름,…" %}`(이름은 `_data/income.yml` programs의 name). 숫자는 income.yml만 쓰고, 공제(`deduct`·`deduct_ages`)도 원문 근거를 주석으로 단다. 소득인정액·소득 기준 제도만 넣는다(건강보험료로 판정하는 제도는 별도 계산기). 결과는 "입력한 소득만 보면 기준 안"처럼 조건을 붙이고 자격을 단정하지 않는다. 계산기·데이터를 고치면 fact-checker 검토. 기준표가 새해로 바뀌면 income.yml만 고치면 모든 글에 반영된다.
 - 그림: `assets/images/tools/`(320px로 줄인 JPG, 흰 배경이라 흰 원 안에). 원본은 `assets/brand/char/`의 어미새·계산기·달력.
 
 ## 요약 카드 이미지 (모든 글에 넣는다)

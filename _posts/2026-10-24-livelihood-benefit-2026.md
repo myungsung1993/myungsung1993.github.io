@@ -65,6 +65,8 @@ image: /assets/images/cards/livelihood-benefit-2026.png
 
 정확한 소득인정액은 신청 뒤 시·군·구 조사로 정해져요. (출처④)
 
+{% include income-check.html keys="생계급여" %}
+
 ### 부모나 자녀가 돈을 잘 벌면?
 
 생계급여는 부모나 자녀가 **고소득·고재산**일 때만 받을 수 없어요. (출처③④)

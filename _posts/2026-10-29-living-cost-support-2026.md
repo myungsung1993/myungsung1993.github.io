@@ -105,6 +105,8 @@ image: /assets/images/cards/living-cost-support-2026.png
 
 ---
 
+{% include income-check.html keys="생계급여,의료급여,주거급여,교육급여,긴급복지지원" %}
+
 ## 생활 속 비용을 덜어 주는 바우처
 
 | 제도 | 핵심 |

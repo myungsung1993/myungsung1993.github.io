@@ -307,6 +307,33 @@ body {
   .inc-tbl { font-size: 13px; color: $brand-color; font-weight: 700; }
 }
 
+// 소득 기준 판별 계산기 (_includes/income-check.html, 2026-12-14)
+.calc-box [hidden] { display: none !important; }
+.calc-box { margin: 18px 0; padding: 14px; border: 2px solid #c9d8ea; border-radius: 16px; background: #f7faff;
+  .calc-title { margin: 0 0 10px; font-weight: 800; font-size: 17px; }
+  .calc-ctrl { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 10px;
+    label { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 15px; }
+    select, input { font: inherit; font-size: 16px; padding: 7px 9px; border: 2px solid #c9d8ea; border-radius: 10px; background: #fff; }
+    input { width: 7.5em; }
+  }
+  .calc-won { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
+  .calc-years { margin-bottom: 10px; }
+  .calc-out { display: grid; gap: 8px; }
+  .calc-pct { margin: 0; background: #eaf2fc; border-radius: 12px; padding: 9px 12px; }
+  .calc-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: center; padding: 9px 12px; border: 1px solid #e3e8ef; border-radius: 12px; background: #fff;
+    b { display: block; } small { display: block; font-size: 12px; color: #5b6676; font-weight: 600; }
+    &.is-in { border-color: #9fd3b4; background: #f1fbf5; .calc-res strong { color: #1d7a45; } }
+    &.is-out .calc-res strong { color: #b4530b; }
+  }
+  .calc-res { text-align: right; font-size: 14px; font-weight: 700;
+    strong { display: block; font-size: 15px; }
+    em { font-style: normal; font-size: 11px; font-weight: 700; color: #c2410c; background: #fff1e6; border-radius: 6px; padding: 1px 6px; margin-left: 4px; }
+    &.is-none { color: #8a94a3; font-weight: 600; }
+  }
+  .calc-hint { margin: 0; font-size: 14px; color: #3a4553; }
+  .calc-foot { margin: 10px 0 0; font-size: 13px; color: #5b6676; }
+}
+
 // 검색창 (분야 타일 아래)
 .home-search { margin: 0 0 24px; }
 .home-search-label { display: block; font-size: 15px; font-weight: 800; margin-bottom: 6px; color: #1b2430; }

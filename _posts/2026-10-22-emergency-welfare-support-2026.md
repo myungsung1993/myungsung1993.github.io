@@ -79,6 +79,8 @@ image: /assets/images/cards/emergency-welfare-support-2026.png
 
 (출처④의 기준 중위소득 × 75%를 직접 계산, 천 원 미만 버림)
 
+{% include income-check.html keys="긴급복지지원" %}
+
 ### ③ 재산이 지역별 기준 이하예요
 
 재산 합계에서 사는 집 1채의 공제액을 뺀 금액이 아래 기준 이하여야 해요. (출처①)
