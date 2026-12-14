@@ -462,6 +462,7 @@ body {
 .deadline-box.is-closed .deadline-closed { display: block; color: #a61b1b; }
 
 /* 글 화면 머리: 분야 배지·총정리·날짜, 제목 아래 대상 태그 (_layouts/post.html) */
+.post-header .post-updated { color: #1a6fd1; font-weight: 700; } // 최근 갱신일 (2026-12-14)
 .post-header .post-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; font-size: 13px; color: #8a95a3; }
 .post-topic { font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
 .post-who { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }

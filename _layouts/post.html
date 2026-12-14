@@ -21,6 +21,10 @@ layout: default
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         {{ page.date | date: date_format }}
       </time>
+      {%- comment -%} 글 내용을 다시 확인·수정하면 머리말 last_modified_at(YYYY-MM-DD). seo-tag dateModified·sitemap lastmod에도 쓰임 {%- endcomment -%}
+      {%- if page.last_modified_at %}{% assign lm = page.last_modified_at | date: "%Y%m%d" %}{% assign pd = page.date | date: "%Y%m%d" %}{% if lm > pd %}
+      <span class="post-updated">· <time datetime="{{ page.last_modified_at | date: "%Y-%m-%d" }}" itemprop="dateModified">{{ page.last_modified_at | date: date_format }}</time> 갱신</span>
+      {%- endif %}{% endif %}
       {%- if page.author -%}
         • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
       {%- endif -%}</p>

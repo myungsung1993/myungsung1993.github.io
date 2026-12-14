@@ -3,6 +3,7 @@ layout: post
 title: "2026 모두의카드(K-패스) 총정리: 대중교통비 기준금액 넘으면 전액 환급 (지역·대상별 금액표, 시차 출퇴근 혜택)"
 description: "수도권 일반 국민은 한 달 교통비가 6만 2천 원(일반형)을 넘으면 넘은 금액을 전부 돌려받아요. 청년은 5만 5천 원이 기준이에요."
 date: 2026-10-17 23:50:00 +0900
+last_modified_at: 2026-11-27
 topic: 생활비
 who: ["만 13세 이상", "누구나"]
 image: /assets/images/cards/modu-card-kpass-2026.png

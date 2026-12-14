@@ -26,6 +26,7 @@ Jekyll(minima 테마) 블로그이며, GitHub Pages로 배포한다. `main` 브�
 3. `_posts/YYYY-MM-DD-영문-슬러그.md` 파일로 작성한다. (파일 이름은 영문 소문자와 하이픈만 사용)
    - 머리말의 `date` 시각은 **push하는 시각보다 이르게** 적는다. 미래 시각이면 Jekyll이 글을 건너뛰고,
      그 글을 가리키는 `post_url` 링크가 깨져서 사이트 빌드 전체가 실패한다. (2026-10-16 실제로 발생)
+   - **이미 올린 글의 내용(숫자·조건·제도 변경)을 다시 확인해 고치면** 머리말 date 바로 아래 `last_modified_at: YYYY-MM-DD`를 그날로 넣거나 바꾼다. 제목 아래 "YYYY.MM.DD 갱신"으로 보이고 검색엔진 수정일(dateModified·sitemap)에도 쓰인다. 역링크 추가·오타 같은 작은 수정에는 바꾸지 않는다(2026-12-14 시작, 처음 값은 출처 확인일 중 가장 늦은 날).
    - push 후 빌드 결과를 확인한다: `https://api.github.com/repos/myungsung1993/myungsung1993.github.io/actions/runs?per_page=1`의 `conclusion`이 `success`인지 본다.
 4. 다 쓰면 **팩트체크**를 한다: 글의 모든 숫자·조건을 공식 출처 원문 문장과 하나씩 대조하고, 원문에 없는 내용은 고치거나 뺀다.
    - 글쓴이(메인)의 자체 대조가 끝나면, **독립 검토 에이전트 `fact-checker`**(`.claude/agents/fact-checker.md`)에게 초안을 넘겨 한 번 더 검토받는다.
