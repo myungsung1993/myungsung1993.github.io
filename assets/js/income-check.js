@@ -75,7 +75,7 @@
         var line = "기준 월 " + won(lim.v) + " 이하" + (lim.calc ? "<em>계산값</em>" : "");
         if (income === null) return '<div class="calc-row"><div>' + name + '</div><div class="calc-res">' + line + "</div></div>";
         var c = counted(p, income, ageIdx), ok = c <= lim.v;
-        var how = deductOf(p, ageIdx) ? "<small>근로·사업소득이면 공제 뒤 " + won(c) + "으로 비교</small>" : "";
+        var how = deductOf(p, ageIdx) ? "<small>" + esc(p.deduct_on || "근로·사업소득") + "이면 공제 뒤 " + won(c) + "으로 비교</small>" : "";
         var verdict = ok ? "입력한 소득만 보면 기준 안이에요" : "기준보다 " + won(c - lim.v) + " 많아요";
         return '<div class="calc-row ' + (ok ? "is-in" : "is-out") + '"><div>' + name + '</div><div class="calc-res"><strong>' + verdict + "</strong>" + line + how + "</div></div>";
       }).join("");
