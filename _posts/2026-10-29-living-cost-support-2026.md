@@ -103,7 +103,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 - 소득은 **기준 중위소득 75% 이하**여야 하고, 재산 기준도 있어요. (출처⑧)
 - 자세히: [2026 긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %})
 
----
+## 우리 집 소득으로 한 번에 확인하기
 
 {% include income-check.html keys="생계급여,의료급여,주거급여,교육급여,긴급복지지원" %}
 
