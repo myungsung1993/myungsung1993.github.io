@@ -18,6 +18,7 @@
 - https://jiwongil.kr/2026/12/12/long-term-care-insurance-2026/ (12/12 새 글, 네이버 끝 · 구글은 12/12 하루 할당량 초과로 못 함 → 12/13에 Claude가 다시)
 - https://jiwongil.kr/2026/12/13/women-career-on-center-2026/ (12/13 새 글)
 - https://jiwongil.kr/2026/12/14/developmental-rehab-voucher-2026/ (12/14 새 글)
+- https://jiwongil.kr/changes-2027/ (12/14 새 페이지) + 홈 https://jiwongil.kr/ · 출산 허브 https://jiwongil.kr/2026/10/14/birth-support-2026/ (내용 갱신)
 (12/12 6개 요청 끝: 네이버 사용자 7개 모두, 구글 서치 콘솔 Claude 6개 — 저소득 지역가입자·국가근로장학금·영양플러스·임의계속가입·간이대지급금·임플란트)
 (12/5 5개 모두 요청 끝: 네이버 사용자, 구글 서치 콘솔 Claude 5개(실업크레딧·햇살론유스·두루누리는 첫 등록, 매입임대·독감은 갱신 재요청))
 
