@@ -1,0 +1,31 @@
+{%- comment -%}
+건강보험료 판정 계산기 (2026-12-14). 사용법: {% include nhis-check.html table="disability_child" pcts="180" name="발달재활서비스" %}
+table = _data/nhis.yml tables 키, pcts = 보여 줄 비율(쉼표, 생략하면 표의 모든 구간), name = 제도 이름.
+계산은 assets/js/nhis-check.js. 입력값은 저장·전송하지 않음. 규칙: CLAUDE.md '도구 페이지'의 계산기 줄
+{%- endcomment -%}
+<div class="calc-box nhis-box" data-table="{{ include.table }}" data-pcts="{{ include.pcts }}" data-name="{{ include.name }}">
+  <p class="calc-title">우리 집 건강보험료로 확인해 보기</p>
+  <div class="calc-ctrl">
+    <label>가구원 수
+      <select class="calc-size">
+        <option value="1">1인</option><option value="2">2인</option><option value="3" selected>3인</option>
+        <option value="4">4인</option><option value="5">5인</option><option value="6">6인</option>
+      </select>
+    </label>
+    <label>가입 유형
+      <select class="nhis-type">
+        <option value="work">직장가입자</option><option value="region">지역가입자</option><option value="mixed">직장+지역 혼합</option>
+      </select>
+    </label>
+    <label>우리 집 한 달 건강보험료(합산)
+      <span class="calc-won"><input class="calc-income" type="number" inputmode="numeric" min="0" step="1" placeholder="예: 150000"> 원</span>
+    </label>
+  </div>
+  <div class="calc-out" aria-live="polite"></div>
+  <p class="calc-foot">건강보험료는 회사 부담분 말고 <b>가입자가 내는 금액(본인부담금)에서 장기요양보험료를 뺀</b> 월 금액을 넣어요(급여명세서·건강보험 고지서에서 확인). 숫자는 각 사업의 2026년 사업안내 표 그대로예요. 가구원 보험료를 합치는 방법은 제도마다 달라요. 7인 이상 가구와 실제 자격은 주민센터·보건소에서 확인하세요. 입력한 금액은 저장되거나 전송되지 않아요.</p>
+</div>
+{%- unless nhis_check_loaded %}
+{%- assign nhis_check_loaded = true %}
+<script type="application/json" id="nhis-check-data">{{ site.data.nhis.tables | jsonify }}</script>
+<script src="{{ "/assets/js/nhis-check.js" | relative_url }}" defer></script>
+{%- endunless %}

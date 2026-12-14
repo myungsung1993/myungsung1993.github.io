@@ -3,7 +3,7 @@ layout: post
 title: "2026 아이돌봄서비스 비용·소득기준: 시간당 1만 2,790원, 정부지원 최대 85% (신청 방법)"
 description: "2026년 이용요금은 시간당 1만 2,790원(기본형)이에요. 정부지원 소득 기준이 기준 중위소득 250% 이하로 넓어졌어요(2025년 200%)."
 date: 2026-10-16 17:20:00 +0900
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-14
 topic: 출산·육아
 who: ["만 12세 이하", "맞벌이 등 양육공백", "중위소득 250% 이하 지원"]
 image: /assets/images/cards/child-care-service-2026.png
@@ -117,6 +117,8 @@ image: /assets/images/cards/child-care-service-2026.png
 
 위 금액은 참고용이에요. 정확한 유형은 주민센터나 복지로에서 정부지원을 신청해 **소득유형을 결정받아야** 알 수 있어요. (출처①)
 
+{% include nhis-check.html table="child_care" name="아이돌봄 정부지원" %}
+
 ### 계산 예시
 
 맞벌이 3인 가구(나형), 취학 전 아이, 기본형을 **한 달 60시간** 쓰면:
@@ -227,5 +229,6 @@ image: /assets/images/cards/child-care-service-2026.png
 2. [아이돌봄 누리집 - 이용요금 안내](https://www.idolbom.go.kr/front/srvcGuide/prttm) - 서비스별 요금, 최소 이용 시간, 할증·할인 (확인일: 2026-11-12)
 3. [대한민국 정책브리핑 - 아이돌봄서비스 지원 대상 '중위소득 250% 이하' 가구까지 확대 (성평등가족부, 2026.1.16.)](https://www.korea.kr/news/policyNewsView.do?newsId=148958189) - 2026년 변경 사항 (확인일: 2026-11-12)
 4. [아이돌봄 누리집 - 서비스 신청 전 사전 준비 안내](https://www.idolbom.go.kr/front/srvcUtztnGuide/beforeApply) - 국민행복카드·회원가입·예치금, 영아종일제와 부모급여 (확인일: 2026-11-12)
+5. [성평등가족부 - 2026년도 아이돌봄 지원사업 안내 (경상남도 복지 누리집 게시본)](https://welfare.gyeongnam.go.kr/board/atchDown.do?no=118) - 소득유형(가~라형) 판정 건강보험료 기준표(51~54쪽), 양육공백 가정, 수급자·차상위·저소득 한부모는 가형, 맞벌이 소득 25% 경감, 250% 초과는 정부지원 없이 이용 (확인일: 2026-12-14)
 
 > 이 글은 **2026년 11월 12일** 기준이에요. 아이돌봄서비스는 예산 사업이라 지원 대상, 시간, 금액이 바뀔 수 있으니 신청 전에 아이돌봄 누리집과 주민센터에서 꼭 확인하세요.

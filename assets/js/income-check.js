@@ -71,7 +71,7 @@
         var lim = limitOf(p, year, n);
         var name = "<b>" + esc(p.name) + "</b><small>중위소득 " + p.pct + "% · " + esc(p.basis) + (p.note ? " · " + esc(p.note) : "") + "</small>";
         if (!lim) return '<div class="calc-row"><div>' + name + '</div><div class="calc-res is-none">' + year + "년 기준 발표 전</div></div>";
-        if (lim.v === null) return '<div class="calc-row"><div>' + name + '</div><div class="calc-res is-none">' + n + "인 가구 기준 없음</div></div>";
+        if (lim.v === null) return '<div class="calc-row"><div>' + name + '</div><div class="calc-res is-none">' + n + "인 칸은 원문 표에 없어요</div></div>";
         var line = "기준 월 " + won(lim.v) + " 이하" + (lim.calc ? "<em>계산값</em>" : "");
         if (income === null) return '<div class="calc-row"><div>' + name + '</div><div class="calc-res">' + line + "</div></div>";
         var c = counted(p, income, ageIdx), ok = c <= lim.v;
@@ -95,5 +95,5 @@
     render();
   }
 
-  document.querySelectorAll(".calc-box").forEach(setup);
+  document.querySelectorAll(".calc-box[data-keys]").forEach(setup);
 })();
