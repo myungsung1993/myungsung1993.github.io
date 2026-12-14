@@ -45,7 +45,8 @@
       ageEl.innerHTML = ageP.deduct_ages.map(function (a, i) { return '<option value="' + i + '">' + esc(a.label) + "</option>"; }).join("");
       ageIdx = ageP.deduct_ages.length > 1 ? 1 : 0;   // 기본은 30%만 빼는 35~64세(가장 덜 유리한 쪽)
       ageEl.value = ageIdx;
-      box.querySelector(".calc-age").hidden = false;
+      var ageLab = box.querySelector(".calc-age"); ageLab.hidden = false;
+      if (ageP.age_label) ageLab.firstChild.nodeValue = ageP.age_label + " ";
       ageEl.addEventListener("change", function () { ageIdx = +ageEl.value; render(); });
     }
     if (years.length > 1) {

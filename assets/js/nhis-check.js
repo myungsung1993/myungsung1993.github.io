@@ -33,7 +33,7 @@
       }).join("");
       var html = rows;
       if (fee !== null) {
-        var tier = firstIn ? esc((firstIn.label ? firstIn.label + "(" : "") + "중위소득 " + firstIn.pct + "% 이하" + (firstIn.label ? ")" : "")) : "";
+        var tier = firstIn ? esc(!firstIn.label ? "중위소득 " + firstIn.pct + "% 이하" : /\(/.test(firstIn.label) ? firstIn.label + " · 중위소득 " + firstIn.pct + "% 이하" : firstIn.label + "(중위소득 " + firstIn.pct + "% 이하)") : "";
         if (!anyCell) html = '<p class="calc-pct">이 가구원 수는 원문 표에 기준이 없어요. 보건소·주민센터에 확인하세요.</p>' + html;
         else if (firstIn && gapBefore) html = '<p class="calc-pct">이 가구원 수는 원문 표에 낮은 구간이 없어서, <b>' + tier + "</b> 범위 안인지만 볼 수 있어요. 본인부담 등급은 주민센터에서 확인하세요.</p>" + html;
         else if (firstIn) html = '<p class="calc-pct">입력한 보험료로 보면 ' + esc(name) + " <b>" + tier + "</b> 구간에 들어요.</p>" + html;
