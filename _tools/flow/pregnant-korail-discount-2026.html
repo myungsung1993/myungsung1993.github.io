@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (코레일 할인제도 안내 맘편한 코레일)
+window.FLOW = { height: 1180, label: "맘편한 코레일 (임산부 열차 할인)",
+  note: { steps: [[1, "임산부 본인이 코레일 철도회원 가입"]], sub: "등록할 때 철도회원번호가 필요해요" },
+  applicant: { y0: 340, y1: 1000, lines: [] },
+  boxes: [
+    { y: 340, h: 300, main: 1, lines: [["head", "임산부 등록 (중 1곳)"], ["title", "정부24 맘편한임신"], ["text", "코레일 역 창구"], ["text", "읍면동 행정복지센터"], ["text", "보건소"]] },
+    { y: 730, h: 270, lines: [["head", "승차권 사기 (중 1곳)"], ["title", "코레일+ · 홈페이지"], ["text", "역 창구"], ["em", "출발 2개월 전~24시간 전"]] } ],
+  arrows: [
+    { type: "in", y: 490, n: 2, label: "등록", sub: ["방문 때", "신분증 · 임신확인서"] },
+    { type: "in", y: 865, n: 3, label: "예매", sub: ["맘편한코레일 메뉴"] } ],
+  notesY: 1070, notes: [[4, "임산부가 신분증 가지고 꼭 함께 타기"]],
+  foot: "2026.12.14 기준 · 출처: 한국철도공사·보조금24" };
+</script><script src="flow.js"></script></body></html>
