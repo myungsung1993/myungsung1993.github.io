@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (2026년 장애인연금 사업안내 제3편 장애아동수당, 복지로)
+window.FLOW = { height: 1200, label: "장애아동수당",
+  note: { main: "신청한 달 치도 전액 지급", sub: "18세 미만 등록 장애아동 · 수급자·차상위 · 상시 신청" },
+  applicant: { y0: 350, y1: 1080, lines: [] },
+  boxes: [
+    { y: 480, h: 230, lines: [["title", "읍·면·동 주민센터"], ["text", "또는 복지로 (중 1곳)"], ["em", "신청 접수"]] },
+    { y: 850, h: 200, main: 1, lines: [["title", "시·군·구"], ["em", "매달 지급"]] } ],
+  arrows: [
+    { type: "in", y: 595, n: 2, label: "신청", sub: ["상시", "주소지 밖도 가능"] },
+    { type: "out", y: 950, n: 4, label: "매달 지급", sub: ["장애아동 명의 계좌"] } ],
+  notesY: 410, notes: [[1, "서류 준비 (장애아동 명의 통장 사본 등)", 410], [3, "시·군·구가 소득·재산 조사 · 지급 결정", 785]],
+  foot: "2026.12.15 기준 · 출처: 보건복지부 장애인연금 사업안내" };
+</script><script src="flow.js"></script></body></html>
