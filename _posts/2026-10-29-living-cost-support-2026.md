@@ -42,6 +42,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 | 만 65세 이상인데 임플란트·틀니가 필요하다 (본인부담 30%, 소득 무관) | [65세 이상 임플란트·틀니 건강보험]({% post_url 2026-12-11-senior-implant-denture-2026 %}) |
 | 혼자 생활하기 어려운 65세 이상(또는 치매·뇌혈관 질환 등) 가족이 있다 (재가급여 본인부담 15%, 신청은 소득 무관) | [노인장기요양보험 등급 신청]({% post_url 2026-12-12-long-term-care-insurance-2026 %}) |
 | 18세 이상 중증장애인이다 | [장애인연금 총정리]({% post_url 2026-10-25-disability-pension-2026 %}) |
+| 18세 미만 장애아동이 있고 수급자·차상위다 | [장애아동수당]({% post_url 2026-12-16-disability-child-allowance-2026 %}) |
 | 실직·질병·폐업으로 갑자기 어려워졌다 | [긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %}) |
 | 소득이 적어 국민연금 보험료가 부담된다 (지역가입자, 신고소득 월 80만 원 미만) | [저소득 지역가입자 보험료 지원]({% post_url 2026-12-06-low-income-regional-pension-support-2026 %}) |
 | 퇴직 뒤 지역 건강보험료가 부담된다 (퇴직 전 18개월 중 직장가입 1년 이상) | [건강보험 임의계속가입]({% post_url 2026-12-09-health-insurance-continued-coverage-2026 %}) |
