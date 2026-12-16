@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (국민연금법 제100조의5, 복지부 12.14. 보도참고자료, 공단 10.1. 보도자료)
+window.FLOW = { height: 1100, label: "청년 생애 첫 연금보험료 지원",
+  note: { main: "18~26세(27세 생일 전)에 신청", sub: "2009년생은 지금 사전신청 · 소득 기준 없음" },
+  applicant: { y0: 340, y1: 960, lines: ["18세 청년", "또는 부모"] },
+  boxes: [
+    { y: 340, h: 220, lines: [["title", "국민연금공단"], ["text", "누리집·앱·지사 (중 1곳)"], ["em", "신청 접수"]] },
+    { y: 680, h: 280, main: 1, lines: [["title", "나라 (국비)"], ["em", "첫 1개월분 보험료"], ["text", "낸 적 있으면"], ["text", "가입기간 1개월 추가"]] } ],
+  arrows: [
+    { type: "in", y: 450, n: 1, label: "신청", sub: ["본인 또는 부모", "앱·누리집·지사"] },
+    { type: "out", y: 820, n: 3, label: "보험료\n지원", sub: ["사전신청한", "2009년생은", "2027년 생일 달"] } ],
+  notesY: 610, notes: [[2, "부모 신청 땐 가족관계 확인", 590], "+전산으로 확인되면 서류 없음"],
+  foot: "2026.12.16 기준 · 출처: 국민연금법·보건복지부·국민연금공단" };
+</script><script src="flow.js"></script></body></html>
