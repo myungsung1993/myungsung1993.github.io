@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (보건복지부 2026.8.31. 정책브리핑, 공단 본인부담상한제·초과금 조회/신청 안내)
+window.FLOW = { height: 1160, label: "본인부담상한제 환급금",
+  note: { main: "진료 다음 해 8월경 상한액 확정", sub: "2026년 진료분은 2027년에 확정 · 안내문이 와요" },
+  applicant: { y0: 340, y1: 1000, lines: ["가입자", "피부양자"] },
+  boxes: [
+    { y: 340, h: 300, lines: [["title", "국민건강보험공단"], ["em", "안내문 발송"], ["text", "전자문서 먼저"], ["text", "안 열면 우편"]] },
+    { y: 760, h: 240, main: 1, lines: [["title", "국민건강보험공단"], ["em", "환급금 지급"], ["text", "본인 명의 계좌로"]] } ],
+  arrows: [
+    { type: "out", y: 430, n: 1, label: "안내문", sub: ["지급신청서 포함"] },
+    { type: "in", y: 560, n: 2, label: "지급 신청", sub: ["누리집·앱·전화", "팩스·우편·지사"] },
+    { type: "out", y: 880, n: 3, label: "환급금\n받기", sub: ["지급동의계좌면", "다음부터 자동"] } ],
+  notesY: 1060, notes: ["문의: 국민건강보험공단 1577-1000"],
+  foot: "2026.12.17 기준 · 출처: 국민건강보험공단·보건복지부" };
+</script><script src="flow.js"></script></body></html>

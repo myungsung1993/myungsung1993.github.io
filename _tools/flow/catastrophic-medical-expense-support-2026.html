@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (공단 재난적의료비 리플릿, 재난적의료비 지원에 관한 법률 제10·12·13조)
+window.FLOW = { height: 1380, label: "재난적의료비 지원",
+  note: { main: "퇴원 다음 날부터 180일 안에 신청", sub: "토요일·공휴일도 날수에 들어가요" },
+  applicant: { y0: 340, y1: 1220, lines: ["환자", "또는 대리인"] },
+  boxes: [
+    { y: 340, h: 260, lines: [["title", "병원·행정복지센터"], ["text", "진단서·영수증·세부내역"], ["text", "가족관계증명서"], ["text", "실손보험 서류는 보험회사"]] },
+    { y: 690, h: 200, lines: [["title", "국민건강보험공단 지사"], ["em", "신청 접수"]] },
+    { y: 1000, h: 220, main: 1, lines: [["title", "국민건강보험공단"], ["em", "지급 결정"], ["text", "30일 안 통보(사유 시 60일)"]] } ],
+  arrows: [
+    { type: "in", y: 470, n: 1, label: "서류 준비", sub: ["비급여 포함", "전체 세부내역"] },
+    { type: "in", y: 790, n: 2, label: "신청", sub: ["지급신청서·동의서"] },
+    { type: "v", y0: 890, y1: 1000, n: 3, label: "지급 결정" },
+    { type: "out", y: 1130, n: 4, label: "지원금\n받기", sub: ["50~80%", "연 5천만 원 한도"] } ],
+  notesY: 1290, notes: ["문의: 공단 1577-1000 · 보건복지상담센터 129"],
+  foot: "2026.12.17 기준 · 출처: 국민건강보험공단·관련 법률" };
+</script><script src="flow.js"></script></body></html>
