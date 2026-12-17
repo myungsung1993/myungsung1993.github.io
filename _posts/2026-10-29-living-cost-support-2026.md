@@ -39,6 +39,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 | 월세를 낮은 금리로 빌리고 싶다 (무주택 세대주, 월 최대 60만 원) | [주거안정 월세대출]({% post_url 2026-11-30-housing-stability-wolse-loan-2026 %}) |
 | 병원비가 부담된다 (소득인정액 중위소득 40% 이하) | [의료급여 총정리]({% post_url 2026-11-07-medical-aid-2026 %}) |
 | 1년 병원비(건강보험 본인부담금)가 많이 나왔다 (상한액 넘은 금액 환급, 소득 무관) | [본인부담상한제 환급금]({% post_url 2026-12-18-health-insurance-out-of-pocket-cap-2026 %}) |
+| 큰 병원비(비급여 포함)로 생활이 어렵다 (기준중위소득 100% 이하 중심·재산 7억 원 이하, 50~80% 지원) | [재난적의료비 지원]({% post_url 2026-12-19-catastrophic-medical-expense-support-2026 %}) |
 | 만 65세 이상이다 | [기초연금 총정리]({% post_url 2026-10-24-basic-pension-2026 %}) |
 | 만 65세 이상인데 임플란트·틀니가 필요하다 (본인부담 30%, 소득 무관) | [65세 이상 임플란트·틀니 건강보험]({% post_url 2026-12-11-senior-implant-denture-2026 %}) |
 | 혼자 생활하기 어려운 65세 이상(또는 치매·뇌혈관 질환 등) 가족이 있다 (재가급여 본인부담 15%, 신청은 소득 무관) | [노인장기요양보험 등급 신청]({% post_url 2026-12-12-long-term-care-insurance-2026 %}) |
