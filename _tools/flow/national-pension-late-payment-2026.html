@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (공단 추납 안내·FAQ: 가능 기간 확인 → 신청(혼인관계증명서) → 다음 달 11~15일경 고지 → 말일까지 일시·분할 납부)
+window.FLOW = { height: 900, label: "국민연금 추후납부(추납)",
+  note: { main: "지금 국민연금에 가입 중인 사람", sub: "소득신고 또는 임의(계속)가입 중 · 최대 119개월" },
+  applicant: { y0: 300, y1: 640, lines: ["가입자"] },
+  boxes: [
+    { y: 300, h: 340, main: 1, lines: [["head", "확인 · 신청"], ["title", "국민연금공단"], ["text", "확인: 1355"], ["text", "신청: 누리집·모바일 가능"], ["em", "혼인관계증명서 필수"]] } ],
+  arrows: [
+    { type: "in", y: 400, n: 1, label: "기간 확인" },
+    { type: "in", y: 520, n: 2, label: "추납 신청" }
+    ],
+  notesY: 715, notes: [[3, "다음 달 11~15일쯤 고지서 발송"], [4, "그달 말일까지 한 번에 또는 나눠 내기"], "+분할은 최대 60회 · 이자 가산"],
+  foot: "2026.12.19 기준 · 출처: 국민연금공단·국민연금법" };
+</script><script src="flow.js"></script></body></html>
