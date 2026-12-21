@@ -43,6 +43,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 | 만 65세 이상이다 | [기초연금 총정리]({% post_url 2026-10-24-basic-pension-2026 %}) |
 | 만 65세 이상인데 임플란트·틀니가 필요하다 (본인부담 30%, 소득 무관) | [65세 이상 임플란트·틀니 건강보험]({% post_url 2026-12-11-senior-implant-denture-2026 %}) |
 | 혼자 생활하기 어려운 65세 이상(또는 치매·뇌혈관 질환 등) 가족이 있다 (재가급여 본인부담 15%, 신청은 소득 무관) | [노인장기요양보험 등급 신청]({% post_url 2026-12-12-long-term-care-insurance-2026 %}) |
+| 돌봄이 필요한 65세 이상인데 장기요양 등급은 없다 (기초생활수급자·차상위계층·기초연금 수급자) | [노인맞춤돌봄서비스 신청]({% post_url 2026-12-22-senior-customized-care-2026 %}) |
 | 18세 이상 중증장애인이다 | [장애인연금 총정리]({% post_url 2026-10-25-disability-pension-2026 %}) |
 | 18세 미만 장애아동이 있고 수급자·차상위다 | [장애아동수당]({% post_url 2026-12-16-disability-child-allowance-2026 %}) |
 | 실직·질병·폐업으로 갑자기 어려워졌다 | [긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %}) |
