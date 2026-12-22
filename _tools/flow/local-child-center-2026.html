@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (2026 나에게 힘이 되는 복지서비스 37~38쪽 신청처, 2026년 사업안내 34~37쪽: 시군구청 제출·확인, 처리기한 7일, 결정통지서, 센터 동의서 뒤 서비스)
+window.FLOW = { height: 1300, label: "지역아동센터",
+  note: { main: "방과후 돌봄이 필요한 18세 미만 초·중학생", sub: "정원 50% 이상은 저소득·한부모·다자녀 등 우선돌봄아동" },
+  applicant: { y0: 340, y1: 1130, lines: ["보호자"] },
+  boxes: [
+    { y: 340, h: 240, lines: [["title", "신청 창구 (중 1곳)"], ["em", "시군구청 · 주민센터"], ["em", "지역아동센터"], ["text", "정부24 온라인도 가능"]] },
+    { y: 700, h: 170, lines: [["title", "주소지 시·군·구청"], ["em", "확인·결정"]] },
+    { y: 930, h: 200, main: 1, lines: [["title", "지역아동센터"], ["em", "돌봄 시작"], ["text", "동의서 받고 방과후 돌봄"]] } ],
+  arrows: [
+    { type: "in", y: 420, n: 1, label: "신청" },
+    { type: "out", y: 790, n: 3, label: "결정 통지", sub: ["처리기한 7일"] },
+    { type: "out", y: 1050, n: 4, label: "돌봄 받기" } ],
+  notesY: 1190, notes: ["문의: 보건복지상담센터 129", [2, "시·군·구청이 신청서와 서류를 확인해요", 650]],
+  foot: "2026.12.22 기준 · 출처: 보건복지부" };
+</script><script src="flow.js"></script></body></html>
