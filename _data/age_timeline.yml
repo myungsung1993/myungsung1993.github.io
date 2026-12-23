@@ -16,8 +16,8 @@
   when: 유치원·어린이집 누리과정·집에서 키울 때(24개월부터)
   slugs: [kindergarten-tuition-support-2026, childcare-fee-support-2026, daycare-waitlist-priority-2026, home-care-allowance-2026]
 - stage: 초등학생
-  when: 방과후 돌봄(학교·지역아동센터)·교육비
-  slugs: [ondongne-elementary-care-2026, local-child-center-2026, school-education-cost-support-2026]
+  when: 방과후 돌봄(학교·지역아동센터·다함께돌봄센터)·교육비
+  slugs: [ondongne-elementary-care-2026, local-child-center-2026, together-care-center-2026, school-education-cost-support-2026]
 - stage: 여러 나이에 걸쳐
   when: 6세 미만 건강검진·영양플러스, 만 12세 이하 예방접종·돌봄·보청기·근로시간 단축, 만 18세 미만 한부모·양육비·장애아동 발달재활·장애아동수당, 15세 이하 병원비 본인부담 경감
   slugs: [infant-health-checkup-2026, nutrition-plus-2026, child-medical-copay-2026, child-vaccination-2026, child-care-service-2026, child-hearing-aid-support-2026, reduced-hours-childcare-2026, single-parent-child-support-2026, teen-single-parent-support-2026, child-support-advance-payment-2026, developmental-rehab-voucher-2026, disability-child-allowance-2026]
