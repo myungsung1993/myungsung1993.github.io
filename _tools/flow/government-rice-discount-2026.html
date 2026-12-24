@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (2025년도 정부관리양곡 매출지침 11~15쪽: 매월 10일까지 읍면동 신청 → 생계급여 공제 또는 계좌 입금 → 택배 배달)
+window.FLOW = { height: 1200, label: "정부양곡 할인",
+  note: { main: "기초생활수급자·차상위계층·한부모가족", sub: "가구원 1명당 월 10kg까지" },
+  applicant: { y0: 340, y1: 1030, lines: ["신청 가구"] },
+  boxes: [
+    { y: 340, h: 430, main: 1, lines: [["title", "행정복지센터"], ["em", "매월 10일까지 신청"], ["text", "주소지 읍·면·동"], ["em", "쌀값 내기"], ["text", "생계급여는 급여에서 빠짐"], ["text", "의료·주거·교육·차상위는"], ["text", "안내받은 계좌로 입금"]] },
+    { y: 850, h: 180, lines: [["title", "택배회사"], ["em", "집으로 배달"], ["text", "주민등록 주소지"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "신청" },
+    { type: "in", y: 640, n: 2, label: "쌀값 내기" },
+    { type: "out", y: 940, n: 3, label: "쌀 받기" } ],
+  notesY: 1090, notes: ["문의: 주소지 읍·면·동 행정복지센터"],
+  foot: "2026.12.24 기준 · 출처: 농림축산식품부" };
+</script><script src="flow.js"></script></body></html>
