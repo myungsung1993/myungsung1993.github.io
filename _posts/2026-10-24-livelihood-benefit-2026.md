@@ -201,6 +201,7 @@ image: /assets/images/cards/livelihood-benefit-2026.png
 - [2027 의료급여 총정리]({% post_url 2026-11-07-medical-aid-2026 %}): 기준 중위소득 40% 이하 가구의 병원비 지원, 1종·2종 본인부담
 - [2026 긴급복지지원 총정리]({% post_url 2026-10-22-emergency-welfare-support-2026 %}): 실직·질병 등 갑작스러운 위기 때 먼저 받는 생계비
 - [2026 에너지바우처 총정리]({% post_url 2026-10-16-energy-voucher-2026 %}): 기초생활수급 가구 중 노인·영유아·장애인 등이 있으면 받는 냉난방비
+- [정부양곡 할인 신청]({% post_url 2026-12-25-government-rice-discount-2026 %}): 생계급여 수급자는 쌀 10kg을 2,500원(2026년 가격)에 사고 쌀값은 급여에서 빠져요
 
 ---
 
