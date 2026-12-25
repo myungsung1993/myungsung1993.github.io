@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~3 (성평등가족부 누리집 공동육아나눔터 운영: 신청절차 및 방법)
+window.FLOW = { height: 1240, label: "공동육아나눔터",
+  note: { main: "부모 등 보호자와 자녀 누구나", sub: "소득 기준 없음 · 이용료 무료 원칙" },
+  applicant: { y0: 340, y1: 1080, lines: ["보호자와", "자녀"] },
+  boxes: [
+    { y: 340, h: 200, main: 1, lines: [["title", "가족센터"], ["em", "누리집·전화 1577-9337"], ["text", "가까운 나눔터 안내"]] },
+    { y: 610, h: 200, lines: [["title", "지역 가족센터·나눔터"], ["em", "운영시간 안내"], ["text", "지역마다 달라요"]] },
+    { y: 880, h: 200, lines: [["title", "공동육아나눔터"], ["em", "방문해서 이용"], ["text", "가입신청서 또는 바로 이용"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "찾기" },
+    { type: "in", y: 710, n: 2, label: "시간 확인" },
+    { type: "in", y: 980, n: 3, label: "방문" } ],
+  notesY: 1130, notes: ["간식·프로그램 비용은 실비로 낼 수 있어요"],
+  foot: "2026.12.25 기준 · 출처: 성평등가족부" };
+</script><script src="flow.js"></script></body></html>
