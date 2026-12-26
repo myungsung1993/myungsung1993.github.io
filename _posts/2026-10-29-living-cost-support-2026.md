@@ -51,6 +51,7 @@ image: /assets/images/cards/living-cost-support-2026.png
 | 실직·휴직·군복무로 국민연금 보험료를 못 낸 기간이 있다 (지금 가입 중, 소득 무관) | [국민연금 추후납부(추납)]({% post_url 2026-12-20-national-pension-late-payment-2026 %}) |
 | 퇴직 뒤 지역 건강보험료가 부담된다 (퇴직 전 18개월 중 직장가입 1년 이상) | [건강보험 임의계속가입]({% post_url 2026-12-09-health-insurance-continued-coverage-2026 %}) |
 | 쌀값을 아끼고 싶다 (기초생활수급자·차상위계층·한부모가족, 10kg 2,500원·10,000원) | [정부양곡 할인]({% post_url 2026-12-25-government-rice-discount-2026 %}) |
+| 채소·과일·고기 살 돈이 부족하다 (생계급여 수급 가구 중 임산부·영유아·아동·34세 이하 청년이 있는 가구) | [농식품 바우처]({% post_url 2026-12-27-agri-food-voucher-2027 %}) |
 | 겨울 난방비·여름 냉방비가 걱정이다 | [에너지바우처 총정리]({% post_url 2026-10-16-energy-voucher-2026 %}) |
 | 도시가스 요금을 할인받고 싶다 (다자녀·수급자·차상위·심한 장애인·유공자) | [도시가스 요금 할인]({% post_url 2026-12-26-city-gas-discount-2026 %}) |
 | 출생 3년 안 된 아기가 있거나 자녀 3명 이상·5인 이상 가구라 전기요금이 부담된다 (소득 무관) | [출산가구·다자녀·대가족 전기요금 할인]({% post_url 2026-11-24-birth-family-electricity-discount-2026 %}) |

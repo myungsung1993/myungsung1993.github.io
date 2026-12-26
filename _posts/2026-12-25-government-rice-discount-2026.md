@@ -136,6 +136,7 @@ image: /assets/images/cards/government-rice-discount-2026.png
 
 - [2026 생활비 지원 총정리]({% post_url 2026-10-29-living-cost-support-2026 %}): 생계급여·주거급여·에너지바우처 등 내 상황에 맞는 제도 찾기
 - [취약계층 통신요금 감면]({% post_url 2026-11-08-telecom-fee-discount-2026 %}): 수급자·차상위계층이 휴대전화 요금을 매달 감면받는 방법
+- [2027 농식품 바우처]({% post_url 2026-12-27-agri-food-voucher-2027 %}): 생계급여 가구 중 임산부·아이·34세 이하 청년이 있으면 받는 국산 먹거리 카드
 - [에너지바우처 총정리]({% post_url 2026-10-16-energy-voucher-2026 %}): 기초생활수급 가구의 냉난방비 지원
 - [한부모가족 아동양육비]({% post_url 2026-10-25-single-parent-child-support-2026 %}): 한부모가족 지원 대상의 소득 기준과 금액
 
