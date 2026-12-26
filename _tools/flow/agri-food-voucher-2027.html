@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (농식품 바우처 누리집 오프라인 신청·바우처 사용방법)
+window.FLOW = { height: 1280, label: "농식품 바우처",
+  note: { main: "생계급여 수급 가구", sub: "임산부·아이·34세 이하 청년이 있는 가구" },
+  applicant: { y0: 340, y1: 1110, lines: ["신청 가구"] },
+  boxes: [
+    { y: 340, h: 200, main: 1, lines: [["title", "신청하는 곳 (중 1곳)"], ["text", "읍·면·동 행정복지센터"], ["text", "농식품 바우처 누리집"], ["text", "전화 1551-0857"]] },
+    { y: 620, h: 130, lines: [["title", "시·군·구"], ["em", "7일 안에 지원 결정"]] },
+    { y: 800, h: 150, lines: [["title", "농협은행"], ["em", "승인 뒤 10일 안에 배송"], ["text", "집이나 행정복지센터로"]] },
+    { y: 990, h: 120, lines: [["title", "지정 매장·온라인몰"], ["text", "본인이 받으면 다음 날부터"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "신청" },
+    { type: "v", y0: 540, y1: 620, n: 2, label: "자격 확인" },
+    { type: "v", y0: 750, y1: 800, label: "" },
+    { type: "out", y: 875, n: 3, label: "카드 받기" },
+    { type: "in", y: 1050, n: 4, label: "사용" } ],
+  notesY: 1170, notes: ["7일·10일은 토요일과 공휴일을 빼고 세요", "2026년 이용 가구는 자격이 되면 자동 신청"],
+  foot: "2026.12.26 기준 · 출처: 농식품 바우처 누리집" };
+</script><script src="flow.js"></script></body></html>
