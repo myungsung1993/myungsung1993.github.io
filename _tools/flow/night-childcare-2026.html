@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4 (정책브리핑 2026.10.20. 틈새돌봄, 2026년도 보육사업안내 Ⅸ-8)
+window.FLOW = { height: 1240, label: "야간연장 보육",
+  note: { main: "보육료를 지원받는 취학 전 아이", sub: "0~2세반은 연장보육 자격이 있어야 해요" },
+  applicant: { y0: 340, y1: 1080, lines: ["보호자"] },
+  boxes: [
+    { y: 340, h: 200, main: 1, lines: [["title", "아이사랑"], ["em", "'야간연장' 골라 찾기"], ["text", "childcare.go.kr"]] },
+    { y: 610, h: 470, lines: [["title", "야간연장 어린이집"], ["text", "전화 문의 받기"], ["text", "신청서 받고 이용자 등록"], ["em", "평일 19:30~24:00"]] } ],
+  arrows: [
+    { type: "in", y: 440, n: 1, label: "찾기" },
+    { type: "in", y: 690, n: 2, label: "전화 문의" },
+    { type: "in", y: 845, n: 3, label: "신청서" },
+    { type: "in", y: 1000, n: 4, label: "이용" } ],
+  notesY: 1130, notes: ["신청서는 처음 이용하기 전까지 내요"],
+  foot: "2026.12.27 기준 · 출처: 교육부" };
+</script><script src="flow.js"></script></body></html>
