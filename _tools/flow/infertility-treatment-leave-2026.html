@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?" 1~4
+window.FLOW = { height: 1430, label: "난임치료휴가 급여",
+  note: { main: "정부 급여는 우선지원대상기업 근로자", sub: "대규모기업은 회사가 4일분을 줘요" },
+  applicant: { y0: 340, y1: 1250, lines: ["근로자"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "회사"], ["text", "연간 6일, 처음 4일 유급"]] },
+    { y: 580, h: 180, lines: [["title", "병원"], ["text", "난임치료 진단서"]] },
+    { y: 820, h: 180, lines: [["title", "회사"], ["text", "고용24에 확인서 제출"]] },
+    { y: 1060, h: 190, main: 1, lines: [["title", "고용24·고용센터"], ["em", "최대 33만 6,840원"]] } ],
+  arrows: [
+    { type: "in", y: 430, n: 1, label: "휴가 신청" },
+    { type: "out", y: 670, n: 2, label: "서류 받기" },
+    { type: "in", y: 910, n: 3, label: "확인서 요청" },
+    { type: "in", y: 1155, n: 4, label: "급여 신청" } ],
+  notesY: 1315, notes: ["휴가가 끝난 날 이후 12개월 안에 신청해요"],
+  foot: "2026.12.30 기준 · 출처: 고용노동부" };
+</script><script src="flow.js"></script></body></html>

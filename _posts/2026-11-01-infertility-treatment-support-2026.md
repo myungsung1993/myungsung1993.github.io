@@ -177,6 +177,7 @@ apply_name: "e보건소"
 
 ## 함께 보면 좋은 글
 
+- [난임치료휴가 유급 4일과 급여 신청]({% post_url 2026-12-30-infertility-treatment-leave-2026 %}): 직장인이 검사·시술 받는 날 쓰는 휴가
 - [임신 사전건강관리 지원 총정리]({% post_url 2026-11-01-preconception-fertility-test-2026 %}): 20~49세 가임력 검사비 여성 13만·남성 5만 원
 - [영구 불임 예상 난자·정자 냉동 지원 총정리]({% post_url 2026-11-02-fertility-preservation-support-2026 %}): 항암치료·수술 전후 난자·정자 냉동 비용 50% 지원
 - [2026 출산지원금 총정리]({% post_url 2026-10-14-birth-support-2026 %}): 임신 후 진료비 바우처, 첫만남이용권, 부모급여
