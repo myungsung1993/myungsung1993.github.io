@@ -146,6 +146,7 @@ apply_name: "정부24"
 - [청년전용 버팀목 전세자금대출]({% post_url 2026-10-16-youth-jeonse-loan-2026 %}): 전세보증금을 낮은 금리로 빌리는 방법
 - [신혼부부 전용 전세자금대출]({% post_url 2026-11-09-newlywed-jeonse-loan-2026 %}): 혼인 7년 이내 부부의 전세대출
 - [전세사기 최소보장제]({% post_url 2026-11-12-jeonse-fraud-minimum-guarantee-2026 %}): 이미 전세사기 피해를 입었다면 볼 제도
+- [HUG 든든전세주택 13차]({% post_url 2026-12-31-hug-deundeun-jeonse-2026 %}): HUG가 집주인인 공공 전세, 2027년 1월 8일까지 모집
 
 ---
 
