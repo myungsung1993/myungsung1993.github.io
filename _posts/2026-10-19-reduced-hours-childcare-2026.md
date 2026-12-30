@@ -174,6 +174,7 @@ image: /assets/images/cards/reduced-hours-childcare-2026.png
 
 - [2026 출산휴가·육아휴직 급여 총정리]({% post_url 2026-10-14-leave-pay-2026 %}): 육아휴직을 얼마나 쓰느냐에 따라 근로시간 단축 기간이 달라져요
 - [2026 아이돌봄서비스 총정리]({% post_url 2026-10-16-child-care-service-2026 %}): 단축 근무 뒤에도 돌봄이 필요할 때 쓰는 정부 돌봄 서비스
+- [임신기 근로시간 단축]({% post_url 2026-12-31-pregnancy-reduced-hours-2026 %}): 아이를 낳기 전 임신 중에 쓰는 하루 2시간 단축
 
 ---
 
