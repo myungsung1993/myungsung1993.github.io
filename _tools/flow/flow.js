@@ -11,7 +11,7 @@
   let s = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${BLUE}"/></marker>`
     + `<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${ORANGE}"/></marker></defs>`
     + `<rect x="14" y="14" width="872" height="${H - 28}" rx="40" fill="#f6f9fd" stroke="#bcd3ef" stroke-width="3"/>`
-    + T(56, 90, 30, F.label, { bold: 700, fill: BLUE }) + T(56, 148, 50, "신청 흐름 한눈에 보기", { bold: 800 })
+    + T(56, 90, 30, F.label, { bold: 700, fill: BLUE }) + T(56, 148, 50, F.heading || "신청 흐름 한눈에 보기", { bold: 800 })
     + `<image href="../../assets/brand/char/think.png" x="716" y="24" width="128" height="146"/>`;
   // 위 주황 상자: 먼저 할 일(번호 있는 단계 또는 한 줄)
   const n = F.note;  // 없으면 주황 상자 생략(그때는 y 200부터 배치)
@@ -23,7 +23,7 @@
   }
   // 신청자 막대
   const a = F.applicant, mid = (a.y0 + a.y1) / 2;
-  s += `<rect x="56" y="${a.y0}" width="190" height="${a.y1 - a.y0}" rx="26" fill="${BLUE}"/>` + T(151, mid - 10, 44, "신청자", { bold: 800, fill: "#fff", mid: 1 });
+  s += `<rect x="56" y="${a.y0}" width="190" height="${a.y1 - a.y0}" rx="26" fill="${BLUE}"/>` + T(151, mid - 10, 44, a.name || "신청자", { bold: 800, fill: "#fff", mid: 1 });
   a.lines.forEach((t, i) => { s += T(151, mid + 36 + i * 34, 25, t, { fill: "#dbe9fb", mid: 1 }); });
   // 기관 상자
   const ST = { head: [26, 700, BLUE], title: [30, 800, "#1b2430"], text: [26, 0, "#4a5565"], em: [28, 800, BLUE] };

@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 신청(이용) 단계 번호
+window.FLOW = { height: 1430, label: "KTX 다자녀 행복",
+  note: { main: "25세 미만 자녀 2명 이상", sub: "2명 30%, 3명 이상 50% 할인" },
+  applicant: { y0: 340, y1: 1250, lines: ["부모"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "코레일"], ["text", "철도회원 가입"]] },
+    { y: 580, h: 180, lines: [["title", "정부24·코레일·읍면동"], ["text", "(중 1곳)"]] },
+    { y: 820, h: 180, lines: [["title", "다자녀 행복 메뉴"], ["text", "출발 24시간 전까지"]] },
+    { y: 1060, h: 190, main: 1, lines: [["title", "KTX 일반실"], ["em", "등록 가족 3명 이상"]] } ],
+  arrows: [
+    { type: "in", y: 430, n: 1, label: "회원 가입" },
+    { type: "in", y: 670, n: 2, label: "가족 등록" },
+    { type: "in", y: 910, n: 3, label: "표 사기" },
+    { type: "in", y: 1155, n: 4, label: "함께 타기" } ],
+  notesY: 1315, notes: ["명절 특별수송기간에는 할인이 없어요"],
+  foot: "2026.12.30 기준 · 출처: 한국철도공사" };
+</script><script src="flow.js"></script></body></html>

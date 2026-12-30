@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 신청(이용) 단계 번호
+window.FLOW = { height: 1430, label: "달빛어린이병원", heading: "이용 흐름 한눈에 보기",
+  note: { main: "밤·휴일에 아이가 아플 때", sub: "소득 기준과 사전 신청 없음" },
+  applicant: { y0: 340, y1: 1250, name: "보호자", lines: ["아이와 함께"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "응급의료포털"], ["text", "지역별 병원 목록"]] },
+    { y: 580, h: 180, lines: [["title", "달빛어린이병원"], ["text", "오늘 운영시간"]] },
+    { y: 820, h: 180, lines: [["title", "달빛어린이병원"], ["text", "운영시간 안에 접수"]] },
+    { y: 1060, h: 190, main: 1, lines: [["title", "협력약국"], ["em", "병원 근처 약국"]] } ],
+  arrows: [
+    { type: "in", y: 430, n: 1, label: "병원 찾기" },
+    { type: "in", y: 670, n: 2, label: "전화 확인" },
+    { type: "in", y: 910, n: 3, label: "접수·진료" },
+    { type: "out", y: 1155, n: 4, label: "약 받기" } ],
+  notesY: 1315, notes: ["급한 상황이면 바로 119에 연락하세요"],
+  foot: "2026.12.30 기준 · 출처: 보건복지부" };
+</script><script src="flow.js"></script></body></html>

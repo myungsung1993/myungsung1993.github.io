@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 신청(이용) 단계 번호
+window.FLOW = { height: 1430, label: "장병내일준비적금",
+  note: { main: "남은 복무기간 1개월 이상", sub: "월 최대 55만 원, 원금 100% 지원" },
+  applicant: { y0: 340, y1: 1250, lines: ["복무 중인","장병"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "은행"], ["text", "금리 비교, 두 곳까지"]] },
+    { y: 580, h: 180, lines: [["title", "소속 기관"], ["text", "가입자격 확인서"]] },
+    { y: 820, h: 180, lines: [["title", "은행"], ["text", "확인서 내고 가입"]] },
+    { y: 1060, h: 190, main: 1, lines: [["title", "은행"], ["em", "지원금도 신청"]] } ],
+  arrows: [
+    { type: "in", y: 430, n: 1, label: "은행 고르기" },
+    { type: "out", y: 670, n: 2, label: "확인서 받기" },
+    { type: "in", y: 910, n: 3, label: "적금 가입" },
+    { type: "in", y: 1155, n: 4, label: "만기 해지" } ],
+  notesY: 1315, notes: ["정부 지원금은 신청 뒤 최대 3개월"],
+  foot: "2026.12.30 기준 · 출처: 국방부·은행연합회" };
+</script><script src="flow.js"></script></body></html>
