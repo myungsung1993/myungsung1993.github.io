@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?"
+window.FLOW = { height: 1190, label: "임신기 근로시간 단축",
+  note: { main: "임신 12주 이내·32주 이후", sub: "위험 질환 진단 시 임신 전 기간" },
+  applicant: { y0: 340, y1: 1010, lines: ["임신한","근로자"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "병원"], ["text", "의사 진단서"]] },
+    { y: 580, h: 180, lines: [["title", "회사"], ["text", "시작 3일 전까지"]] },
+    { y: 820, h: 190, main: 1, lines: [["title", "회사"], ["em", "월급 그대로 2시간 단축"]] } ],
+  arrows: [
+    { type: "out", y: 430, n: 1, label: "진단서 받기" },
+    { type: "in", y: 670, n: 2, label: "문서로 신청" },
+    { type: "out", y: 915, n: 3, label: "단축 시작" } ],
+  notesY: 1075, notes: ["같은 임신으로 다시 신청할 때는 진단서 생략"],
+  foot: "2026.12.30 기준 · 출처: 고용노동부" };
+</script><script src="flow.js"></script></body></html>

@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><title>flow</title></head><body><script>
+// 번호 = 본문 "어떻게 신청하나요?"
+window.FLOW = { height: 1660, label: "든든전세주택 13차",
+  note: { main: "무주택 세대구성원이면 신청", sub: "소득·자산 심사가 없어요" },
+  applicant: { y0: 340, y1: 1490, lines: ["무주택","세대"] },
+  boxes: [
+    { y: 340, h: 180, lines: [["title", "안심전세포털"], ["text", "1월 8일 오후 5시까지"]] },
+    { y: 580, h: 180, lines: [["title", "HUG 추첨"], ["text", "1월 11일 발표 예정"]] },
+    { y: 820, h: 180, lines: [["title", "HUG"], ["text", "1월 18일 오후 5시까지"]] },
+    { y: 1060, h: 180, lines: [["title", "HUG 자격 확인"], ["text", "3월 24일 발표 예정"]] },
+    { y: 1300, h: 190, main: 1, lines: [["title", "집 보고 계약"], ["em", "최장 8년 거주"]] } ],
+  arrows: [
+    { type: "in", y: 430, n: 1, label: "온라인 신청" },
+    { type: "out", y: 670, n: 2, label: "대상자 확인" },
+    { type: "in", y: 910, n: 3, label: "서류 제출" },
+    { type: "out", y: 1150, n: 4, label: "당첨자 확인" },
+    { type: "in", y: 1395, n: 5, label: "계약" } ],
+  notesY: 1555, notes: ["집 열람은 2027년 4~5월 예정이에요"],
+  foot: "2026.12.30 기준 · 출처: 주택도시보증공사" };
+</script><script src="flow.js"></script></body></html>
